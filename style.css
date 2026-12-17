@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fbf5;
+    color: #244333;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #176342;
+}
+
+nav a {
+    text-decoration: none;
+    color: #244333;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    background: #155c3d;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4c542;
+    color: #244333;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.vegetables {
+    font-size: 55px;
+    margin-top: 35px;
+}
+
+#products {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+#products h2,
+#about h2,
+#order h2 {
+    margin-bottom: 30px;
+    color: #176342;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.emoji {
+    background: #edf6e9;
+    font-size: 65px;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 12px;
+    color: #718075;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.add {
+    display: block;
+    background: #176342;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+#about {
+    background: #edf6e9;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+#order {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #176342;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+footer {
+    background: #123c2a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
